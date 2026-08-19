@@ -13,8 +13,8 @@ wagtail start mysite --template=https://github.com/wagtail/wagtail-custom-base-p
 For macOS / Linux:
 
 ```bash
-python -m venv mysite/env
-source mysite/env/bin/activate
+python -m venv mysite-env
+source mysite-env/bin/activate
 pip install wagtail
 
 wagtail start mysite --template=https://github.com/wagtail/wagtail-custom-base-page-template/archive/main.zip
